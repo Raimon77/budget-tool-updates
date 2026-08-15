@@ -1,10 +1,10 @@
 {
   "version": "0.1.0",
-  "notes": "Première version de Budget Tool.",
-  "pub_date": "2026-08-15T14:01:26Z",
+  "notes": "Correction de la connexion au backend Render de Budget Tool.",
+  "pub_date": "2026-08-15T17:45:34.971Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV0lGSHg0L1dzaTAwTktURkwvQnlPclEzaDZDR052QVE3NXE4YVd6SUFtU2hRVkFoVjQ3TmlTdHM0d2Q1SjhtQ01OSWlyK3ZrVXZod3RVamdvTURma1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2Nzk2Njc4CWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjBfeDY0LXNldHVwLmV4ZQpxTGZ6VGF5bmlVTUVDVHhPU3c4UW83c2tpc0Z5TWhjbzBYcjNHUWJVK2JlNkJKQ3N0WlFJRFcyWDFPQnYrbHJrVWNBTUZXaGNHM1IzUmlKejExckhBQT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV0JOK3B4WUxFWHZKSEUrSEpWOGJudkVIWEZheHhMaUtpcENRUkVFQnFJMmZyYnR6eHZCZnVMY1hRY1BMdUpOSXloQzByWUxHbVh6c0ozbUpqT0RzV1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODE1MDI2CWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjBfeDY0LXNldHVwLmV4ZQpWMFc3SS9xVTVWNm5SSThHTTlLUHR0aVpReVBoZG9lK1NXOGlUN2Qwa21mSDVIS25QSENudUlXY0pnWFc4VXZPMGtZVkV2a1lTYTZRT0xGaU1QZzdDdz09Cg==",
       "url": "https://raw.githubusercontent.com/Raimon77/budget-tool-updates/main/files/0.1.0/Budget%20Tool_0.1.0_x64-setup.exe"
     }
   }

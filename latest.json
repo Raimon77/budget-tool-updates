@@ -1,11 +1,19 @@
 {
-  "version": "0.1.0",
-  "notes": "Nouveau tableau de bord et connexion Finance Executive de Budget Tool.",
-  "pub_date": "2026-08-15T20:25:24.287Z",
+  "version": "0.1.2",
+  "notes": "Voir les nouveautés dans cette mise à jour.",
+  "pub_date": "2026-08-16T12:38:16.9Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV0lrZTdXMGlyTzVZVXpJZXJmYWVENTZoRDZrZUZkSmtkUUZTVjZGYmtOY3Vzb3JmLzdXK2RNbVhMTnZ4S2ROSTRKdzJEckJKQXVEbDNkZVZNWWNhTVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODIyMjk0CWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjBfeDY0LXNldHVwLmV4ZQp6cGhIMUVUbWRuRmZWWVB3Lzc2b2ZvRWc0VS9tb01rRXdMMDdqVGo1WFBtNVVTeCtTNkxJMWZSVTNtWVBrQjJSQU8vZjdnV055REZObWdML2dDNlBCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Raimon77/budget-tool-updates/main/files/0.1.0/Budget%20Tool_0.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV1BnK3drU3BjVzAzZjl3SmgwQnQzaU1KMUdpaDExVExWTzF1Q2tyVFNRc2ZxVCtIcVBRNFdFUlJjb0VkRGNhS25hZU5VNnB5NlBkQUFUdDFpR0RPM1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODgzODkyCWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjJfeDY0X2VuLVVTLm1zaQozNWJTeE8rVkg2VXI0YktjRkM0VHZyckx4bFZrbEtXMG5ONUx6QWJnVlBRZHdVYXpscnNkbENQdmpBdW9LdWY5aUJ5QzdXaGZrUTJpcUc1U1NMM0pBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Raimon77/budget-tool-updates/main/files/0.1.2/Budget.Tool_0.1.2_x64_en-US.msi"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV1BnK3drU3BjVzAzZjl3SmgwQnQzaU1KMUdpaDExVExWTzF1Q2tyVFNRc2ZxVCtIcVBRNFdFUlJjb0VkRGNhS25hZU5VNnB5NlBkQUFUdDFpR0RPM1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODgzODkyCWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjJfeDY0X2VuLVVTLm1zaQozNWJTeE8rVkg2VXI0YktjRkM0VHZyckx4bFZrbEtXMG5ONUx6QWJnVlBRZHdVYXpscnNkbENQdmpBdW9LdWY5aUJ5QzdXaGZrUTJpcUc1U1NMM0pBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Raimon77/budget-tool-updates/main/files/0.1.2/Budget.Tool_0.1.2_x64_en-US.msi"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV0JTTEo4RHg3NmN2ekZqU2JQYVk1d0wrYzdEbWhrOVZvRXVDUEFlS1R2bE5zVWpERTlDTjdNSlJwRHFBdTRtZ1ljOGVwWFdlT3RmYUcxNWFvNG9WM0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODgzODkyCWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjJfeDY0LXNldHVwLmV4ZQpDbVNPUU1GQ2RUbkl3Vm8ybzIvaXMxMVNucXIrbGg1NXBJdlR5YlcwbUVheTVtNEZkYnFCV1FIOXg5VER2MGxXNE5yb3RHOXNlR28xY3RKZWR4THRBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Raimon77/budget-tool-updates/main/files/0.1.2/Budget.Tool_0.1.2_x64-setup.exe"
     }
   }
 }

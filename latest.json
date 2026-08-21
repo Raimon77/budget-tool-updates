@@ -1,19 +1,19 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "notes": "Voir les nouveautés dans cette mise à jour.",
-  "pub_date": "2026-08-16T12:38:16.9Z",
+  "pub_date": "2026-08-21T11:31:10.198Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV1BnK3drU3BjVzAzZjl3SmgwQnQzaU1KMUdpaDExVExWTzF1Q2tyVFNRc2ZxVCtIcVBRNFdFUlJjb0VkRGNhS25hZU5VNnB5NlBkQUFUdDFpR0RPM1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODgzODkyCWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjJfeDY0X2VuLVVTLm1zaQozNWJTeE8rVkg2VXI0YktjRkM0VHZyckx4bFZrbEtXMG5ONUx6QWJnVlBRZHdVYXpscnNkbENQdmpBdW9LdWY5aUJ5QzdXaGZrUTJpcUc1U1NMM0pBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Raimon77/budget-tool-updates/main/files/0.1.2/Budget.Tool_0.1.2_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV09WNUpQdVVGSG5MTmdBVGJwY29JdGlnR3RldDJVakN5VEpvQ3Mwbm9GTUhKNkMrMGNTQUd0ZStlQTRIcTVLSzBKTC8vc3NyaDRMRlppdUt4RTZKQUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MzExODY1CWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjNfeDY0X2VuLVVTLm1zaQowbVBYZHNWUlo0VzRrZ2dTV3VLQTRrN0EyazUvZmRQc3czY1VzSm5QUFlNK213VnFSUDEzL0JpVHoyODZYa1d0VmtoTGFXdlptODBxd0Y2OG4xRXZCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Raimon77/budget-tool-updates/main/files/0.1.3/Budget.Tool_0.1.3_x64_en-US.msi"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV1BnK3drU3BjVzAzZjl3SmgwQnQzaU1KMUdpaDExVExWTzF1Q2tyVFNRc2ZxVCtIcVBRNFdFUlJjb0VkRGNhS25hZU5VNnB5NlBkQUFUdDFpR0RPM1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODgzODkyCWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjJfeDY0X2VuLVVTLm1zaQozNWJTeE8rVkg2VXI0YktjRkM0VHZyckx4bFZrbEtXMG5ONUx6QWJnVlBRZHdVYXpscnNkbENQdmpBdW9LdWY5aUJ5QzdXaGZrUTJpcUc1U1NMM0pBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Raimon77/budget-tool-updates/main/files/0.1.2/Budget.Tool_0.1.2_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV09WNUpQdVVGSG5MTmdBVGJwY29JdGlnR3RldDJVakN5VEpvQ3Mwbm9GTUhKNkMrMGNTQUd0ZStlQTRIcTVLSzBKTC8vc3NyaDRMRlppdUt4RTZKQUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MzExODY1CWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjNfeDY0X2VuLVVTLm1zaQowbVBYZHNWUlo0VzRrZ2dTV3VLQTRrN0EyazUvZmRQc3czY1VzSm5QUFlNK213VnFSUDEzL0JpVHoyODZYa1d0VmtoTGFXdlptODBxd0Y2OG4xRXZCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Raimon77/budget-tool-updates/main/files/0.1.3/Budget.Tool_0.1.3_x64_en-US.msi"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV0JTTEo4RHg3NmN2ekZqU2JQYVk1d0wrYzdEbWhrOVZvRXVDUEFlS1R2bE5zVWpERTlDTjdNSlJwRHFBdTRtZ1ljOGVwWFdlT3RmYUcxNWFvNG9WM0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODgzODkyCWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjJfeDY0LXNldHVwLmV4ZQpDbVNPUU1GQ2RUbkl3Vm8ybzIvaXMxMVNucXIrbGg1NXBJdlR5YlcwbUVheTVtNEZkYnFCV1FIOXg5VER2MGxXNE5yb3RHOXNlR28xY3RKZWR4THRBdz09Cg==",
-      "url": "https://raw.githubusercontent.com/Raimon77/budget-tool-updates/main/files/0.1.2/Budget.Tool_0.1.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV0pDcyt2Rkc3dEtPY0h3WTVpWUhoRXdnTGgySkRMVFYvak1tclQ5Y3BsV1dvckQvVUhDVHVySVNmN3MrNjhEL0cyRENYY3hFWWJsRDB2WGdoSkcrdGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MzExODY1CWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjNfeDY0LXNldHVwLmV4ZQpWM3o1NzlhZE9neGh2cFBodlp4eUg2bmhTL0VQdHFDQUYydys4dlBLV1BYSWVEZ1JUSStRUjlXYkE4NG93bTF0ZUpjcUxnL1EyenVPZ1EyNEFYUGxCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/Raimon77/budget-tool-updates/main/files/0.1.3/Budget.Tool_0.1.3_x64-setup.exe"
     }
   }
 }

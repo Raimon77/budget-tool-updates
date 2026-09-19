@@ -1,0 +1,19 @@
+{
+  "version": "0.1.4",
+  "notes": "Voir les nouveautés dans cette mise à jour.",
+  "pub_date": "2026-09-19T20:43:22.244Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV01ydmZ1R054b2pSVnk0SG96QXRoWDUvVzZIQ1kzbm9vcXBpbWp6bHNoVyszYldhYlc4M252bjRiOFpvVWxRQjRybG5aRERHVUcveFFiM1ZYWWxTalFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg5ODUwNTk4CWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjRfeDY0X2VuLVVTLm1zaQpCS1RYenBBaXg0TEk5SnB6djJ4WmlVYWl1azZaMVpPMGZ1b1N1dmFvT003a1RETzBka2tBYkJBMVNpN1NVK2xTYytHM2hpZmVaVGZZREVnVkVMUEJEdz09Cg==",
+      "url": "https://github.com/Raimon77/budget-tool-frontend/releases/download/app-v0.1.4/Budget.Tool_0.1.4_x64_en-US.msi"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV01ydmZ1R054b2pSVnk0SG96QXRoWDUvVzZIQ1kzbm9vcXBpbWp6bHNoVyszYldhYlc4M252bjRiOFpvVWxRQjRybG5aRERHVUcveFFiM1ZYWWxTalFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg5ODUwNTk4CWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjRfeDY0X2VuLVVTLm1zaQpCS1RYenBBaXg0TEk5SnB6djJ4WmlVYWl1azZaMVpPMGZ1b1N1dmFvT003a1RETzBka2tBYkJBMVNpN1NVK2xTYytHM2hpZmVaVGZZREVnVkVMUEJEdz09Cg==",
+      "url": "https://github.com/Raimon77/budget-tool-frontend/releases/download/app-v0.1.4/Budget.Tool_0.1.4_x64_en-US.msi"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUenJyRjRvWEVRV0pReDdhUG9QcFFuaXBiRlVUY1RXb2JoRm9wWTBxY0ZzbEhlSTlqR0tlNTFiNjc3M3FjM2VzL2pCaVJERmdLVWhucHFVVm9hQzM2aVJxREhObGQrQUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg5ODUwNTk4CWZpbGU6QnVkZ2V0IFRvb2xfMC4xLjRfeDY0LXNldHVwLmV4ZQpBT0ptaXY2dUNMQ1g1NVRlUlcyZHZ2RGRCWWNzSVFTSmljTmEzdHB5SnRhenhBSUdIbzYySDJVUHhaRjZtd1lzWENnaktlQmF5M0NzWW0zV0NpQU1EUT09Cg==",
+      "url": "https://github.com/Raimon77/budget-tool-frontend/releases/download/app-v0.1.4/Budget.Tool_0.1.4_x64-setup.exe"
+    }
+  }
+}
